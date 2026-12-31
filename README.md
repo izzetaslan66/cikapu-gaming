@@ -1,3 +1,3 @@
-# Cikapu Gaming
+# Cikapu Games
 
-Website and privacy policy for Cikapu Gaming games.
+Website and privacy policy for Cikapu Games games.
